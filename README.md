@@ -43,8 +43,10 @@ Encontrou um erro? Informe a versão do jogo e do mod e onde o texto aparece. [R
 
 ## Créditos e licença
 
+**Código e ferramentas:** [GNU AGPL v3.0](LICENSE).
+
 Tradução e manutenção por [Yuri Cunha](https://github.com/isyuricunha). Jogo e arte oficial de [Lafrontier](https://store.steampowered.com/app/2135150/Elin/). Apoio voluntário via Pix `pix@yuricunha.com`.
 
-A tradução e a documentação originais, no que o projeto pode licenciar, seguem a [CC BY-NC-SA 4.0](./LICENSE). A licença exige crédito, indicação de alterações, uso não comercial e compartilhamento das adaptações sob a mesma licença ou outra compatível autorizada. O código mantém seus avisos de licença. Textos, marcas, arte e demais recursos de terceiros continuam sujeitos aos direitos de seus titulares. [Resumo da licença](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+A tradução e a documentação originais, no que o projeto pode licenciar, seguem a [CC BY-NC-SA 4.0](./LICENSE-CONTENT). A licença exige crédito, indicação de alterações, uso não comercial e compartilhamento das adaptações sob a mesma licença ou outra compatível autorizada. O código mantém seus avisos de licença. Textos, marcas, arte e demais recursos de terceiros continuam sujeitos aos direitos de seus titulares. [Resumo da licença](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [Permissão adicional para integração oficial](./GAME-DEVELOPER-PERMISSION.md) · [Como contribuir](./CONTRIBUTING.md)

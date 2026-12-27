@@ -36,7 +36,7 @@ where reasonably practicable. Attribution must not imply endorsement.
 
 ## Relationship to the public license
 
-The public CC BY-NC-SA 4.0 license in LICENSE remains unchanged. This document is
+The public CC BY-NC-SA 4.0 license in LICENSE-CONTENT remains unchanged. This document is
 an additional permission for the specified official game integration; it allows
 the commercial use described above without requiring the proprietary game as a
 whole to be distributed under Creative Commons. It does not waive the public
